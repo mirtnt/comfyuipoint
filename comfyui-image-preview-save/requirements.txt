@@ -1,0 +1,5 @@
+# ComfyUI Image Preview & Save 依赖
+# ComfyUI 已自带 Pillow 和 numpy，此处仅作为文档参考
+
+# Pillow>=10.0.0
+# numpy>=1.22.0

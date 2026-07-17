@@ -1,0 +1,4 @@
+# ComfyUI Prompt Aggregator 依赖
+# ComfyUI 已自带 torch，此处仅作为文档参考
+
+# torch>=2.0.0
